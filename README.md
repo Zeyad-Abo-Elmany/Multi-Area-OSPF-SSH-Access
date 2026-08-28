@@ -2,8 +2,6 @@
 
 A secure enterprise network simulation implementing **Multi-Area OSPF routing** for scalable traffic management and **SSH v2** for secure remote administrative access.
 
-## 📐 Network Topology
-![Topology](./Screenshot_OSPF_SSH.png)
 
 ## 🎯 Key Features & Technical Implementation
 * **Multi-Area OSPF Configuration:**
